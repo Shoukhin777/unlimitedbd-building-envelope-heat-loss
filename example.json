@@ -1,13 +1,22 @@
 {
-  "surfaces": [
-    [
-      10,
-      0.5
-    ],
-    [
-      20,
-      1
-    ]
-  ],
-  "delta_t": 10
+  "inside_c": 26,
+  "outside_c": 36,
+  "surfaces": {
+    "roof": {
+      "area_m2": 80,
+      "u_value": 2.5
+    },
+    "walls": {
+      "area_m2": 110,
+      "u_value": 2.0
+    },
+    "windows": {
+      "area_m2": 14,
+      "u_value": 5.7
+    }
+  },
+  "air": {
+    "volume_m3": 240,
+    "changes_per_hour": 1
+  }
 }

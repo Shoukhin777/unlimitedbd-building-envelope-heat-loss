@@ -1,24 +1,137 @@
 [
-  [
+ [
+  {
+   "inside_c": 26,
+   "outside_c": 36,
+   "surfaces": {
+    "roof": {
+     "area_m2": 80,
+     "u_value": 2.5
+    },
+    "walls": {
+     "area_m2": 110,
+     "u_value": 2.0
+    },
+    "windows": {
+     "area_m2": 14,
+     "u_value": 5.7
+    }
+   },
+   "air": {
+    "volume_m3": 240,
+    "changes_per_hour": 1
+   }
+  },
+  {
+   "heat_flow": "into the building",
+   "total_watts": 5790,
+   "kwh_per_day": 138.96,
+   "watts_per_degree": 579,
+   "parts": [
     {
-      "surfaces": [
-        [
-          10,
-          0.5
-        ],
-        [
-          20,
-          1
-        ]
-      ],
-      "delta_t": 10
+     "name": "walls",
+     "watts": 2200,
+     "share_percent": 38
     },
     {
-      "watts": 250
+     "name": "roof",
+     "watts": 2000,
+     "share_percent": 34.5
+    },
+    {
+     "name": "windows",
+     "watts": 798,
+     "share_percent": 13.8
+    },
+    {
+     "name": "air leaks",
+     "watts": 792,
+     "share_percent": 13.7
     }
-  ],
-  [
-    {},
-    null
-  ]
+   ]
+  }
+ ],
+ [
+  {
+   "inside_c": 20,
+   "outside_c": -5,
+   "surfaces": {
+    "wall": {
+     "area_m2": 10,
+     "u_value": 0.3
+    }
+   }
+  },
+  {
+   "heat_flow": "out of the building",
+   "total_watts": 75,
+   "kwh_per_day": 1.8
+  }
+ ],
+ [
+  {
+   "inside_c": 20,
+   "outside_c": 20,
+   "surfaces": {
+    "wall": {
+     "area_m2": 10,
+     "u_value": 0.3
+    }
+   }
+  },
+  {
+   "heat_flow": "none",
+   "total_watts": 0
+  }
+ ],
+ [
+  {},
+  null
+ ],
+ [
+  {
+   "inside_c": 20,
+   "outside_c": 0,
+   "surfaces": {}
+  },
+  null
+ ],
+ [
+  {
+   "inside_c": 20,
+   "outside_c": 0,
+   "surfaces": {
+    "w": {
+     "area_m2": -1,
+     "u_value": 1
+    }
+   }
+  },
+  null
+ ],
+ [
+  {
+   "inside_c": 20,
+   "outside_c": 0,
+   "surfaces": {
+    "w": {
+     "area_m2": 1
+    }
+   }
+  },
+  null
+ ],
+ [
+  {
+   "inside_c": -300,
+   "outside_c": 0,
+   "surfaces": {
+    "w": {
+     "area_m2": 1,
+     "u_value": 1
+    }
+   }
+  },
+  null
+ ]
 ]
